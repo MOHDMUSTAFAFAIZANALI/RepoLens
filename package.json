@@ -1,0 +1,14 @@
+{
+  "name": "repolens-explorer",
+  "version": "0.1.0",
+  "description": "Explore import graphs and review the impact of changes locally.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:MOHDMUSTAFAFAIZANALI/RepoLens",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test core.test.js",
+    "report": "node cli.js ."
+  }
+}

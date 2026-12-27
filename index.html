@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RepoLens</title>
+  <meta name="description" content="Follow imports, inspect code and plan a contribution to any public GitHub project or local folder.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header><div class="bar wrap">
+    <a class="brand" href="./" aria-label="RepoLens home"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <path d="M4 17 20 8l16 9v8l-16 9-16-9z" fill="#593af8"/>
+      <path d="m4 17 16 9 16-9M20 26v8" stroke="#fff" stroke-width="2"/>
+      <path d="M3 12 20 2l17 10-17 10z" fill="#9079ff" stroke="white" stroke-width="2"/>
+      <path d="m13 12 7-4 7 4-7 4z" fill="white"/>
+    </svg>RepoLens</a>
+    <form id="analyzer">
+      <label class="input"><span data-icon="github"></span><input id="repo" aria-label="GitHub repository" placeholder="Paste a GitHub URL or owner/repo" autocomplete="off" spellcheck="false"></label>
+      <button class="primary" id="go">Analyze <span data-icon="arrow"></span></button>
+    </form>
+    <button id="folder"><span data-icon="folder"></span>Open folder</button>
+    <input type="file" id="local" multiple webkitdirectory hidden>
+    <a class="icon" title="RepoLens on GitHub" aria-label="RepoLens on GitHub" href="https://github.com/MOHDMUSTAFAFAIZANALI/RepoLens" target="_blank" rel="noopener" data-icon="github"></a>
+  </div></header>
+  <main class="wrap">
+    <div id="status" role="status" hidden></div>
+    <div class="heading">
+      <div><h1 id="name"></h1><div id="metrics"></div></div>
+      <button id="download"><span data-icon="download"></span>Export guide</button>
+    </div>
+    <nav aria-label="Repository views"></nav>
+    <section id="content" aria-label="Repository workspace"></section>
+    <footer><span><span data-icon="shield"></span>Local files stay in this browser</span>
+      <button class="link" id="reset">Load sample</button><button class="link" id="about">How it works</button>
+    </footer>
+  </main>
+  <dialog id="modal"><div class="title"><b id="dialogTitle"></b><button class="icon" id="close" aria-label="Close" data-icon="close"></button></div><div id="body"></div></dialog>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
